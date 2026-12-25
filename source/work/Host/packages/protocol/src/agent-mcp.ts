@@ -1,0 +1,12 @@
+import {z} from 'zod';
+import {Binding,Receipt} from './shared-agent-ports.ts';
+const Id=z.string().min(1).max(256),Hash=z.string().regex(/^[a-f0-9]{64}$/),URL=z.string().url().max(2000);
+export const MCPDiscoveryInput=z.strictObject({endpoint:URL,authentication:z.enum(['none','oauth'])});
+export const MCPRegistrationInput=z.strictObject({reviewId:Id,reviewDigest:Hash,expectedRevision:Id,selectedPermissions:z.array(Id).max(20),credentialRef:Id.optional()});
+export const MCPCandidate=z.strictObject({name:Id,description:z.string().max(1200),inputSchema:z.json(),outputSchema:z.json().optional(),schemaHash:Hash});
+export type MCPCandidate=z.infer<typeof MCPCandidate>;
+export const MCPReview=z.strictObject({reviewId:Id,reviewDigest:Hash,expiresAt:z.number(),endpoint:URL,authentication:z.enum(['none','oauth']),origins:z.array(URL).max(24),credentialDestinations:z.array(URL).max(24),requestedPermissions:z.array(Id).max(20),candidates:z.array(MCPCandidate).max(256),destinations:z.strictObject({issuer:URL,authorization:URL,token:URL,registration:URL.optional(),identity:URL.optional()}).optional(),binding:Binding});
+export type MCPReview=z.infer<typeof MCPReview>;
+export const MCPRegistration=z.strictObject({registrationId:Id,revision:Id,review:MCPReview,selectedPermissions:z.array(Id).max(20),credentialRef:Id.optional(),receipt:Receipt});
+export type MCPRegistration=z.infer<typeof MCPRegistration>;
+export const MCPState=z.strictObject({version:z.literal('mcp-state/1'),registrations:z.array(MCPRegistration).max(24)});

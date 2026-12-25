@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the source version and entry point used in your work."
+title: "Da Environment Research Preview"
+type: software
+authors:
+  - given-names: "Aly"
+    family-names: "Dawlad"
+    affiliation: "Da Applied AI Lab"
+    website: "https://github.com/alydawlad"
+version: "0.1.0-dev.1"
+repository-code: "https://github.com/DaAppliedAI/da-environment-preview"
+license: MIT
+url: "https://github.com/DaAppliedAI/da-environment-preview"

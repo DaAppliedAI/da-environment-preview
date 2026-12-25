@@ -1,0 +1,9 @@
+{
+  "format": "da.runtime-candidate.v1",
+  "revision": "da-environment-runtime-7ed8ff4e363a6af7",
+  "hostApi": "0.1.35",
+  "inventorySha256": "f9df4a29739daf2eebd760a2aa4d0b2517be130da16d55a4c16ca29e5fddd191",
+  "integrationSourcesSha256": "7ed8ff4e363a6af78df1c11ca7728b9e2e0d784dd64e28996a80e007c455bcd0",
+  "reviewedUpstreamSha256": "8fc7fc69ece715b372273acb34f806df8cc61dec4794ebf785eb4dbd03f8b56f",
+  "coverage": "combined-source"
+}

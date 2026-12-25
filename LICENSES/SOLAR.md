@@ -1,0 +1,1 @@
+The One Bundle navigation, preferences and example app symbols use [Solar by 480 Design](https://www.figma.com/community/file/1166831539721848736), distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source package `@iconify-json/solar` 1.2.18. Selected outline and bold paths were combined, sized and recolored. App and provider marks remain separate.

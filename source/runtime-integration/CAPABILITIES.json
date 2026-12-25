@@ -1,0 +1,53 @@
+{
+  "interfaceVersion": "0.3.0",
+  "hostApi": "0.1.35",
+  "backendVersion": "0.1.0",
+  "objectstackVersion": "18.6.0",
+  "protocolVersion": "2025-11-25",
+  "discovery": {
+    "developerInventory": "{{SOURCE}} compatibility, reviewed six-tool schemas and verified source pins",
+    "authorizedObjectContext": "live backend_references_context through injected gate",
+    "installedDiscover": "unverified; native UI owner required",
+    "generalObjectStackServiceDiscovery": "not exposed by this interface"
+  },
+  "actions": [
+    "da_record_create",
+    "da_record_update",
+    "da_record_undo"
+  ],
+  "tools": [
+    "backend_references_context",
+    "backend_query",
+    "backend_list",
+    "backend_get",
+    "backend_invoke",
+    "backend_receipt"
+  ],
+  "transport": {
+    "portable": "in-process example using actual {{SOURCE}} verified nativeBackendClient",
+    "native": "injected admitted services.call gate; unverified here",
+    "mcpStdio": "{{SOURCE}} underlying service contract present; not exercised here",
+    "http": "unsupported"
+  },
+  "authority": "trusted host composition; no actor or grant in public inputs",
+  "storage": "actual {{SOURCE}} verified ObjectKernel, ObjectStack plugins and SQLite transaction/receipt ledger",
+  "concurrency": "same-workspace-process Promise retries; not independent writer processes",
+  "exampleStop": "monotonic fixture policy retained across process restart; receipt reconciliation permitted",
+  "nativeStop": "unverified",
+  "interruption": "SIGKILL after committed write, before reply consumption; reopen and reconcile",
+  "unsupported": [
+    "model execution",
+    "new model loop",
+    "agent harness launch",
+    "native installation",
+    "production authentication",
+    "native signing",
+    "Sales or invoicing business rules",
+    "cross-resource query expansion",
+    "mid-commit fault injection",
+    "power-loss durability"
+  ],
+  "targetIdentity": "generated solely from externally pinned candidate input",
+  "nodeRequirement": ">=24.23.0 <25; Mac kit 24.18.1 not qualified",
+  "historicalProvenance": "Reviewed upstream bytes originated in product-96401fd0-r7 and matched product-5a1d8fd8-r8; this is provenance, not the active target identity."
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "daslides",
+    "name": "DaSlides",
+    "kind": "Presentation",
+    "noun": "deck",
+    "summary": "Build a deck and keep your speaker notes beside each slide.",
+    "releaseNotes": "Edit slides, add speaker notes and present from the selected slide.",
+    "repository": "https://github.com/DaAppliedAI/daslides",
+    "commit": "3d12dda1b67385e1ed3315f6c57777c384c6527a",
+    "version": "0.1.0-dev.1",
+    "entry": "apps/daslides/main.tsx",
+    "tile": "packages/editor-kit/src/assets/slides.svg",
+    "glyph": {
+      "outline": "M3 4h18M5 4v12h14V4M12 16v5m-4 0 4-4 4 4M10 9v2m4-2v2",
+      "filled": "M2 3h20v2h-1v12h-8l4 4h-3l-2-2-2 2H7l4-4H3V5H2ZM9 8v4h2V8zm4 0v4h2V8z"
+    },
+    "posters": {
+      "banner": "lab/media/banner.png",
+      "wide": "lab/media/wide.png",
+      "portrait": "lab/media/portrait.png"
+    },
+    "views": [
+      "home",
+      "editor"
+    ],
+    "access": [
+      "document",
+      "preferences"
+    ]
+  },
+  {
+    "id": "dadocs",
+    "name": "DaDocs",
+    "kind": "Document",
+    "noun": "document",
+    "summary": "Write and format a document, one page at a time.",
+    "releaseNotes": "Edit paragraphs and headings, adjust the layout and reopen your work.",
+    "repository": "https://github.com/DaAppliedAI/dadocs",
+    "commit": "8df4d5af1d423771d959b5d39de96112714c4895",
+    "version": "0.1.0-dev.1",
+    "entry": "apps/dadocs/main.tsx",
+    "tile": "packages/editor-kit/src/assets/docs.svg",
+    "glyph": {
+      "outline": "M14 3H6Q4 3 4 5v14q0 2 2 2h6a8 8 0 0 0 8-8V9l-6-6v5q0 1 1 1h5M10 12v2m4-2v2",
+      "filled": "M13 2H6a3 3 0 0 0-3 3v14q0 3 3 3h6a9 9 0 0 0 9-9v-3h-6q-2 0-2-2ZM15 2v6h6ZM9 12v4h2v-4zm4 0v4h2v-4z"
+    },
+    "posters": {
+      "banner": "lab/media/banner.png",
+      "wide": "lab/media/wide.png",
+      "portrait": "lab/media/portrait.png"
+    },
+    "views": [
+      "home",
+      "editor"
+    ],
+    "access": [
+      "document",
+      "preferences"
+    ]
+  },
+  {
+    "id": "dasheets",
+    "name": "DaSheets",
+    "kind": "Workbook",
+    "noun": "sheet",
+    "summary": "Organize a table and see totals change as you type.",
+    "releaseNotes": "Edit a grid, follow formulas and check totals after reopening.",
+    "repository": "https://github.com/DaAppliedAI/dasheets",
+    "commit": "972fa09132053161b83d6f42af0cbd28226e866e",
+    "version": "0.1.0-dev.1",
+    "entry": "apps/dasheets/main.tsx",
+    "tile": "packages/editor-kit/src/assets/sheets.svg",
+    "glyph": {
+      "outline": "M6 3h12q3 0 3 3v12q0 3-3 3H6q-3 0-3-3V6q0-3 3-3ZM3 10h18M3 15.5h18M9 10v11m6-11v11M10 6v1m4-1v1",
+      "filled": "M6 2h12q4 0 4 4v12q0 4-4 4H6q-4 0-4-4V6q0-4 4-4ZM9 4v4h2V4zm4 0v4h2V4zM4 10v4h4v-4zm6 0v4h4v-4zm6 0v4h4v-4zM4 16v4h4v-4zm6 0v4h4v-4zm6 0v4h4v-4z"
+    },
+    "posters": {
+      "banner": "lab/media/banner.png",
+      "wide": "lab/media/wide.png",
+      "portrait": "lab/media/portrait.png"
+    },
+    "views": [
+      "home",
+      "editor"
+    ],
+    "access": [
+      "document",
+      "preferences"
+    ]
+  },
+  {
+    "id": "dadesk",
+    "name": "DaDesk",
+    "kind": "Workspace",
+    "noun": "workspace",
+    "summary": "Find your decks, documents and sheets in one place.",
+    "releaseNotes": "Browse recent files, pin a favourite and open it in the same editor.",
+    "repository": "https://github.com/DaAppliedAI/dadesk",
+    "commit": "73742987dbc3339f9d4b4b613c8fa2b21f8dd173",
+    "version": "0.1.0-dev.1",
+    "entry": "apps/dadesk/main.tsx",
+    "tile": "packages/editor-kit/src/assets/desk.svg",
+    "glyph": {
+      "outline": "M10 3H6Q3 3 3 6v12q0 3 3 3h6a9 9 0 0 0 0-18ZM10 3v18M3 13h7M14 11v2m3-2v2",
+      "filled": "M9 3H6Q2 3 2 7v6h7ZM2 15v2q0 4 4 4h3v-6ZM11 3v18h2a9 9 0 0 0 0-18ZM14 10v4h2v-4zm3 0v4h2v-4z"
+    },
+    "posters": {
+      "banner": "lab/media/banner.png",
+      "wide": "lab/media/wide.png",
+      "portrait": "lab/media/portrait.png"
+    },
+    "views": [
+      "collection"
+    ],
+    "access": [
+      "index",
+      "open"
+    ],
+    "members": [
+      "daslides",
+      "dadocs",
+      "dasheets"
+    ]
+  }
+]

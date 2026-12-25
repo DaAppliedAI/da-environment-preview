@@ -1,0 +1,54 @@
+/* Contour 1.2.0 host palette and application-specific colours. */
+:root {
+  --canvas: #f2f0ea;
+  --bg: #faf9f5;
+  --raised: #fefdfa;
+  --soft: #efede6;
+  --ink: #1a1916;
+  --ink-2: #4d4943;
+  --ink-3: #6f695f;
+  --line: #e7e3da;
+  --line-2: #d2cdc2;
+  --accent-tint: #e6e3da;
+  --info: #4f6b78;
+  --slides:#b5470f;
+  --docs:#1554c6;
+  --sheets:#147043;
+  --blue-paper:#e2ebf7;
+  --blue-ink:#275787;
+  --green-paper:#dfede4;
+  --green-ink:#235c46;
+  --peach-paper:#f5e7d8;
+  --peach-ink:#884420;
+  --garden:#193d33;
+  --cream:#fff7e3;
+  --paper:#ffffff;
+  --grid:#efede6;
+  --heading:#e2efe6;
+  --overlay:rgb(25 24 21 / .28);
+  --shadow-menu:0 12px 32px -6px #1a191624,0 1px 2px #1a19160d;
+}
+@media(prefers-color-scheme:dark){
+:root {
+  --canvas: #161513;
+  --bg: #1d1c19;
+  --raised: #252420;
+  --soft: #2b2926;
+  --ink: #f5f3ea;
+  --ink-2: #cfc9be;
+  --ink-3: #a8a196;
+  --line: #36332f;
+  --line-2: #4b4741;
+  --accent-tint: #36332e;
+  --info: #a8c0cc;
+  --blue-paper:#213343;
+  --blue-ink:#afcff4;
+  --green-paper:#21372a;
+  --green-ink:#bbddc4;
+  --peach-paper:#412c23;
+  --peach-ink:#fac797;
+  --slides:#ffab70;
+  --docs:#94bdff;
+  --sheets:#78d5a0;
+}
+}
