@@ -1,0 +1,40 @@
+[
+  {
+    "schema": "da-lab/1",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "kind": "capability",
+    "id": "reopen-across-workspaces",
+    "title": "Reopen the same file with or without a workspace",
+    "summary": "An editor keeps a saved file when a person adds or removes an optional workspace.",
+    "actor": "A person working in a desktop browser",
+    "input": "A clean profile, DaSlides enabled by itself and one local deck with a new speaker note.",
+    "output": "The editor, optional workspace and editor after removal all open the same deck ID with the same note.",
+    "check": "Add DaSlides in Discover and open Garden talk. Change the speaker note and finish the edit. Restart the browser with the same profile. Reopen the deck directly and through DaDesk. Remove DaDesk and reopen from Slides. Compare the file ID, note and file count.",
+    "limits": "Use the same path and browser profile. This check covers bundled browser editors and local storage. Native installation, provider access and device sync are outside the check.",
+    "links": [
+      "da-environment"
+    ]
+  },
+  {
+    "schema": "da-lab/1",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "kind": "artifact",
+    "id": "da-environment",
+    "title": "Da Environment Research Preview",
+    "summary": "A browser host for DaSlides, DaDocs, DaSheets and optional DaDesk, with local read-only tools and portable instructions. Includes a separate runtime example.",
+    "version": "0.1.0-dev.1",
+    "source": "https://github.com/DaAppliedAI/da-environment-preview/releases/tag/v0.1.0-dev.1",
+    "repository": "https://github.com/DaAppliedAI/da-environment-preview",
+    "commit": "a5c8fe2f0f971f7ecff7d4f31c464569bb862648",
+    "path": "browser/build.mjs",
+    "licence": "MIT for Dawlad code. Third-party dependencies, fonts and icons retain the terms in the accompanying notices.",
+    "capabilities": [
+      "reopen-across-workspaces"
+    ],
+    "use": "Run node browser/build.mjs from the repository root. Open dist/index.html in a desktop browser and choose DaSlides in Discover. Use the Garden talk example to check a speaker note.",
+    "limits": "Research Preview. Local storage only. Requires a desktop browser and access to dependencies during the build. No native installer or managed agent service.",
+    "evidence": "Chrome on Linux preserved the deck ID and note after a profile restart and after Desk removal. A document edit persisted and sheet totals recalculated to 10 and 62. See docs/capability.md and browser/walkthrough.cjs."
+  }
+]
