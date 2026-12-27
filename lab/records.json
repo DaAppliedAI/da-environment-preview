@@ -20,21 +20,65 @@
     "schema": "da-lab/1",
     "credit": "Aly Dawlad · Da Applied AI Lab",
     "revision": 1,
+    "kind": "capability",
+    "id": "switch-local-work",
+    "title": "Keep a draft while switching tabs",
+    "summary": "Open a workspace, Office and a draft together, then open a document only when needed.",
+    "actor": "A person with the Mac workspace download",
+    "input": "A clean local profile and the included samples.",
+    "output": "The three tabs retain their state. A delayed editor offers a retry that opens the same file.",
+    "check": "Right-click Office and choose Open in new tab. Open DaAgent, type an unsent draft, switch to DaDesk and back. Check the draft. Close Office and DaAgent. Choose Samples, open a presentation, edit the speaker note, finish the edit and reopen it from DaDesk.",
+    "limits": "Office uses sample colleagues. Drafts stay local. The preview does not send messages or run a model. Local files depend on the same storage profile and location.",
+    "links": [
+      "da-environment"
+    ]
+  },
+  {
+    "schema": "da-lab/1",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 2,
     "kind": "artifact",
     "id": "da-environment",
     "title": "Da Environment Research Preview",
-    "summary": "A browser host for DaSlides, DaDocs, DaSheets and optional DaDesk, with local read-only tools and portable instructions. Includes a separate runtime example.",
+    "summary": "Try two local workspaces. Add or remove DaDesk in a browser without moving your files, or switch between DaDesk, a sample Office and an unsent draft in the Mac interface.",
     "version": "0.1.0-dev.1",
     "source": "https://github.com/DaAppliedAI/da-environment-preview/releases/tag/v0.1.0-dev.1",
     "repository": "https://github.com/DaAppliedAI/da-environment-preview",
-    "commit": "a5c8fe2f0f971f7ecff7d4f31c464569bb862648",
+    "commit": "e05d68328a5cbcde8b7d14c1a5fa3942ff2b6aba",
     "path": "browser/build.mjs",
     "licence": "MIT for Dawlad code. Third-party dependencies, fonts and icons retain the terms in the accompanying notices.",
     "capabilities": [
-      "reopen-across-workspaces"
+      "reopen-across-workspaces",
+      "switch-local-work"
     ],
-    "use": "Run node browser/build.mjs from the repository root. Open dist/index.html in a desktop browser and choose DaSlides in Discover. Use the Garden talk example to check a speaker note.",
-    "limits": "Research Preview. Local storage only. Requires a desktop browser and access to dependencies during the build. No native installer or managed agent service.",
-    "evidence": "Chrome on Linux preserved the deck ID and note after a profile restart and after Desk removal. A document edit persisted and sheet totals recalculated to 10 and 62. See docs/capability.md and browser/walkthrough.cjs."
+    "use": "Extract the Mac workspace ZIP and open Workspace/index.html in Chrome. For the Mac window, run bash build.sh in the extracted folder and open Da Environment Preview.app. Right-click Office, choose Open in new tab, open DaAgent and type a draft. Switch to DaDesk and back. For the separate browser experiment, extract the browser ZIP and open Browser/index.html. Add DaSlides in Discover and edit the notes in Garden talk. Finish the edit, restart Chrome in the same profile, add DaDesk and reopen the deck. Remove DaDesk and check the note again in Slides.",
+    "limits": "Use sample data and keep each folder and profile in place. Both downloads run offline with separate storage. The Swift window needs macOS 13 or later and Xcode Command Line Tools. Office and agent drafts are local examples. The signed production installer, hosted models, live colleagues and sync are excluded.",
+    "evidence": "All 41 files of a clean browser build matched the download. The Mac archive passed three local launches with disposable WebKit stores. The WebKit and Chrome tests retained a draft, opened all three editors, checked a note after reload and recovered a delayed editor with the same file ID. See mac/test.cjs, docs/workspace.md, docs/capability.md and archive/SHA256SUMS.txt.",
+    "prior": "https://github.com/DaAppliedAI/da-environment-preview/blob/5605975d6cf6e6235504e2f60366dad4fbc34302/lab/records.json",
+    "change": "Preserve both runnable workspaces, add a Mac reproduction check and include the two poster formats."
+  },
+  {
+    "schema": "da-lab/1",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "kind": "preview",
+    "id": "da-environment-workspace",
+    "title": "Da Environment Research Preview",
+    "summary": "Try two local workspaces. Add or remove DaDesk in a browser without moving your files, or switch between DaDesk, a sample Office and an unsent draft in the Mac interface.",
+    "artifact": "da-environment",
+    "version": "0.1.0-dev.1",
+    "capabilities": [
+      "reopen-across-workspaces",
+      "switch-local-work"
+    ],
+    "audience": "People who work across editors and developers building integrated workspaces.",
+    "task": "Keep an unsent draft while moving between three tabs.",
+    "result": "Right-click Office and choose Open in new tab. Open DaAgent, type an unsent draft, switch to DaDesk and back. Check the draft. Close Office and DaAgent. Choose Samples, open a presentation, edit the speaker note, finish the edit and reopen it from DaDesk. The draft and the saved note should remain.",
+    "limits": "Use sample data and keep each folder and profile in place. Both downloads run offline with separate storage. The Swift window needs macOS 13 or later and Xcode Command Line Tools. Office and agent drafts are local examples. The signed production installer, hosted models, live colleagues and sync are excluded.",
+    "source": "https://github.com/DaAppliedAI/da-environment-preview/releases/tag/v0.1.0-dev.1",
+    "wide": "https://raw.githubusercontent.com/DaAppliedAI/da-environment-preview/e05d68328a5cbcde8b7d14c1a5fa3942ff2b6aba/lab/media/wide.png",
+    "portrait": "https://raw.githubusercontent.com/DaAppliedAI/da-environment-preview/e05d68328a5cbcde8b7d14c1a5fa3942ff2b6aba/lab/media/portrait.png",
+    "alt": "Da Environment surrounded by DaDesk, DaDocs, DaSheets and DaSlides. The agent pointer illustrates the project direction.",
+    "rights": "Da Applied AI Lab research preview posters from the Da Environment series, supplied for this release. The source tree preserves both originals and the software notices."
   }
 ]
