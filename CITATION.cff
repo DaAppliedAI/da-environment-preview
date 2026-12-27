@@ -11,3 +11,5 @@ version: "0.1.0-dev.1"
 repository-code: "https://github.com/DaAppliedAI/da-environment-preview"
 license: MIT
 url: "https://github.com/DaAppliedAI/da-environment-preview"
+date-released: 2026-12-27
+abstract: "A research preview of modular applications and local workspaces. The browser experiment checks file identity when a workspace is added or removed. The Mac example tests switching between tabs, local draft retention and loading editors on demand. Both packages and their build instructions are in the source archive."

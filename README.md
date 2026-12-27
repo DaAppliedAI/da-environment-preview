@@ -1,14 +1,23 @@
 # Da Environment
 
-**Research Preview · Browser edition · 0.1.0-dev.1**
+**Research Preview · Browser and Mac · 0.1.0-dev.1**
 
 Da Environment is a modular host for applications, skills and local tools. We are investigating how people and AI agents can work on the same task while a person controls which tools are available and what those tools can read.
 
-[**Download Da Environment for a desktop browser**](https://github.com/DaAppliedAI/da-environment-preview/raw/refs/heads/downloads/0.1.0-dev.1/Da-Environment-browser.zip) · [Checksums](https://github.com/DaAppliedAI/da-environment-preview/blob/downloads/0.1.0-dev.1/SHA256SUMS.txt) · [Guides](docs/README.md) · [Contribute](CONTRIBUTING.md)
+![Da Environment surrounded by DaDesk, DaDocs, DaSheets and DaSlides](lab/media/wide.png)
 
-Extract the ZIP and open `Browser/index.html` in Chrome. The editors and all required assets are included. You can work offline without a sign-in, project ID or model key. This download runs in a browser. It leaves installed desktop applications alone.
+The poster illustrates the project's direction. The agent in the Mac example keeps a local draft. Neither download runs a model.
 
-![Discover lists independent apps and offers separate views for connectors, skills and collections](docs/images/01-discover.png)
+| What you want to try | How to start |
+| --- | --- |
+| [**Mac workspace ZIP**](https://github.com/DaAppliedAI/da-environment-preview/releases/download/v0.1.0-dev.1/Da-Environment-Mac.zip) | Extract the folder and open `Workspace/index.html` in Chrome. To use the Swift window, run `bash build.sh` in that folder on a Mac with Xcode Command Line Tools. [Five checks](mac/README.md) |
+| [**Browser ZIP**](https://github.com/DaAppliedAI/da-environment-preview/releases/download/v0.1.0-dev.1/Da-Environment-browser.zip) | Extract the folder and open `Browser/index.html` in Chrome. Use Discover to add or remove apps. [Walkthrough](docs/capability.md) |
+
+Both ZIPs are also in [archive](archive) for offline use. They use separate local stores. Start with sample data in a fresh profile.
+
+[Checksums](archive/SHA256SUMS.txt) · [Screenshots and requirements](docs/workspace.md) · [Guides](docs/README.md) · [Contribute](CONTRIBUTING.md)
+
+![Mac workspace with DaDesk, Office and DaAgent open together](docs/images/mac-tabs.png)
 
 ## Why we are building this
 
@@ -20,7 +29,7 @@ We want a person and their AI colleagues to be able to turn an unforeseen need i
 * Adding a workspace gives the person another route to the same file. Removing it leaves the work with its editor.
 * A skill supplies instructions. Permission to read information is a separate choice. A connector gets a specific operation with a defined result.
 
-## Try it
+## Try the browser edition
 
 1. Choose **Discover → DaSlides → Get**. Open **Garden talk** and add a question in Speaker notes. Click the slide to finish the edit.
 2. Close Chrome and reopen the same page with the same profile. Choose **Slides → Garden talk** and check the note.

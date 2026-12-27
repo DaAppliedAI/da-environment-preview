@@ -25,7 +25,7 @@ const notices=join(out,'LICENSES');
 mkdirSync(cache,{recursive:true});
 mkdirSync(notices,{recursive:true});
 cpSync(join(root,'LICENSES'),notices,{recursive:true});
-for(const name of ['LICENSE','NOTICE.md','THIRD_PARTY_NOTICES.md']) cpSync(join(root,name),join(out,name));
+for(const name of ['LICENSE','NOTICE.md','THIRD_PARTY_NOTICES.md']) cpSync(join(name==='NOTICE.md'?browser:root,name),join(out,name));
 
 function sources(a) {
   const local=process.env.DA_SOURCES;

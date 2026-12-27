@@ -1,0 +1,59 @@
+.tabs {
+  position: absolute;
+  top: 0;
+  left: var(--rail-w, 76px);
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 46px;
+  padding: 0 4px 0 2px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  border-radius: 10px;
+  color: var(--ink-2);
+}
+
+.tab[data-active] {
+  background: var(--raised);
+  color: var(--ink);
+  box-shadow: 0 1px 3px var(--lift-3);
+}
+
+.tabMain {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 8px 0 10px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 500 13px/16px var(--font-sans);
+  cursor: default;
+}
+
+.tab[data-active] .tabMain {
+  font-weight: 600;
+}
+
+.tab[data-active] .tabMain:has(+ .tabClose) {
+  padding-right: 0;
+}
+
+.tabClose {
+  display: grid;
+  place-items: center;
+  width: 12px;
+  height: 12px;
+  margin: 0 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+}
+
