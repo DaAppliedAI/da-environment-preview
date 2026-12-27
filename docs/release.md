@@ -14,3 +14,21 @@ The [Lab manifest](../lab/records.json) pairs a capability with its implementati
 6. Follow the [Lab handbook](https://daappliedai.org/docs/publish-software) for a separate submission. An interactive preview needs a reachable task, cleared artwork and the release link. The workflows in this repository validate the build and record locally in CI. They do not submit a listing.
 
 Keep the artifact ID stable when correcting a record. Increase its revision and preserve the earlier evidence.
+
+## Check the independent timestamp
+
+The RFC 3161 timestamp covers the **Zenodo archive ZIP** for [this edition](https://doi.org/10.5281/zenodo.25675199). It was issued by [FreeTSA](https://www.freetsa.org/index_en.php) on 27 December 2026 at 03:52:04 UTC. It establishes that the timestamped digest existed by then. It makes no claim about authorship or the time development began.
+
+The archive has SHA-256 `0f549e7a1e74142f5095dc1a95af28774eb712dd5f39ed361cc3584159e602a2`. GitHub's generated source ZIP has a different wrapper. After removing the top directory, all 187 files matched. The Mac and browser downloads also matched the two packages inside the deposit.
+
+To check the timestamp, obtain the FreeTSA root certificate independently and verify it according to your trust policy. In a fresh directory with OpenSSL 3, run
+
+```sh
+curl -fSL 'https://zenodo.org/api/records/25675199/files/DaAppliedAI/da-environment-preview-v0.1.0-dev.1.zip/content' -o zenodo.zip
+curl -fSL 'https://github.com/DaAppliedAI/da-environment-preview/releases/download/v0.1.0-dev.1/Zenodo-25675199.tsr' -o zenodo.tsr
+curl -fSL https://freetsa.org/files/cacert.pem -o cacert.pem
+openssl ts -verify -in zenodo.tsr -data zenodo.zip -CAfile cacert.pem
+openssl ts -reply -in zenodo.tsr -text
+```
+
+The expected result is `Verification: OK`. This proof was added after the deposit so that the archived bytes and release tag stay unchanged.
