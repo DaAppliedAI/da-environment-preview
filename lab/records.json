@@ -36,7 +36,7 @@
   {
     "schema": "da-lab/1",
     "credit": "Aly Dawlad · Da Applied AI Lab",
-    "revision": 2,
+    "revision": 3,
     "kind": "artifact",
     "id": "da-environment",
     "title": "Da Environment Research Preview",
@@ -54,8 +54,12 @@
     "use": "Extract the Mac workspace ZIP and open Workspace/index.html in Chrome. For the Mac window, run bash build.sh in the extracted folder and open Da Environment Preview.app. Right-click Office, choose Open in new tab, open DaAgent and type a draft. Switch to DaDesk and back. For the separate browser experiment, extract the browser ZIP and open Browser/index.html. Add DaSlides in Discover and edit the notes in Garden talk. Finish the edit, restart Chrome in the same profile, add DaDesk and reopen the deck. Remove DaDesk and check the note again in Slides.",
     "limits": "Use sample data and keep each folder and profile in place. Both downloads run offline with separate storage. The Swift window needs macOS 13 or later and Xcode Command Line Tools. Office and agent drafts are local examples. The signed production installer, hosted models, live colleagues and sync are excluded.",
     "evidence": "All 41 files of a clean browser build matched the download. The Mac archive passed three local launches with disposable WebKit stores. The WebKit and Chrome tests retained a draft, opened all three editors, checked a note after reload and recovered a delayed editor with the same file ID. See mac/test.cjs, docs/workspace.md, docs/capability.md and archive/SHA256SUMS.txt.",
-    "prior": "https://github.com/DaAppliedAI/da-environment-preview/blob/5605975d6cf6e6235504e2f60366dad4fbc34302/lab/records.json",
-    "change": "Preserve both runnable workspaces, add a Mac reproduction check and include the two poster formats."
+    "prior": "https://github.com/DaAppliedAI/da-environment-preview/blob/21b44a0be02c0f69f03dc8cdc6f835eb9cb9e9fc/lab/records.json",
+    "change": "Add the published GitHub release date and the Zenodo version DOI. The tagged code and the packages are unchanged.",
+    "published": "2026-12-27",
+    "archived": "2026-12-27",
+    "archive": "https://zenodo.org/records/25675199",
+    "doi": "10.5281/zenodo.25675199"
   },
   {
     "schema": "da-lab/1",

@@ -2,6 +2,8 @@
 
 **Research Preview · Browser and Mac · 0.1.0-dev.1**
 
+[Archived edition · 10.5281/zenodo.25675199](https://doi.org/10.5281/zenodo.25675199) · [All versions](https://doi.org/10.5281/zenodo.25675198) · [Lab artifact](https://daappliedai.org/research/work/artifacts/da-environment/Overview?version=0.1.0-dev.1)
+
 Da Environment is a modular host for applications, skills and local tools. We are investigating how people and AI agents can work on the same task while a person controls which tools are available and what those tools can read.
 
 ![Da Environment surrounded by DaDesk, DaDocs, DaSheets and DaSlides](lab/media/wide.png)
